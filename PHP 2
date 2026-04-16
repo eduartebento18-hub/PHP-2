@@ -6,9 +6,10 @@ $precos = [850.00, 1950.90, 320.50, 450.00, 380.00];
 $quantidades = [15, 0, 32, 8, 0];
 
 $categorias = ["Hardware", "Periféricos", "Monitores", "Cabos", "Redes de Computadores"];
+$patrimonioTotal = [0];
 ?>
 
-<!DOctype html>
+<!DOCTYPE html>
 <html lang = "pt-BR">
     <head>
         <meta charset = "UTF-8">
@@ -53,10 +54,33 @@ p.min.css" rel="stylesheet">
                         <td>
                             <button class = "btn btn-sm btn-warning">Editar</button>
                     </td>
+                    <tfoot colspan = "5">Valor Total do Patrimonio em Estoque: R$[]
+                </tfoot>
                 </tr>
                 <?php    
                 } //Aqui fechamos a chave do laço FOR!
                 ?>
             </tbody>
         </table>
+        <div class = "row mt-5">
+            <div class = "col-md-4">
+                <div class = "card">
+                    <div class = "card-header bg-secondary text-white">
+                        Departamento da Loja
+                </div>
+                <ul class = "list-group list-group-flush">
+                    <?php
+                    foreach ($categorias as $departamento) {
+                        ?>
+                            <li class = "list-group=item d-flex justify-content-between
+                            align-items-center">
+                            <?php echo $departamento; ?>
+                            <span class = "badge bg-primary rounded-pill">Ver</span>
+                    </li>
+                    <?php
+                    }    
+                    ?>
+                </ul>
+            </div>
+        </div>
     </div>
